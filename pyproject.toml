@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "stata"
+version = "0.1.0"
+description = ""
+authors = ["Park Jimin <parkjimin788@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.13"
+jupyter = "^1.1.1"
+ipykernel = "<5"
+stata-kernel = "^1.14.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
